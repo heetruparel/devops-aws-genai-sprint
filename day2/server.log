@@ -1,0 +1,6 @@
+INFO: Server started on port 8080
+ERROR: Database connection failed
+WARNING: High memory usage
+ERROR: Timeout while calling payment API
+INFO: Health check passed
+ERROR: Disk write failed
