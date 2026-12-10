@@ -1,0 +1,12 @@
+{
+    "timestamp": "2026-12-10 06:53:05",
+    "host": "Devendras-MacBook-Pro.local",
+    "os": "Darwin",
+    "metrics": {
+        "cpu_percent": 31.44,
+        "ram_percent": 54.87,
+        "disk_percent": 62.48
+    },
+    "status": "HEALTHY",
+    "warnings": []
+}
